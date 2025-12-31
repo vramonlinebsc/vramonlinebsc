@@ -1,18 +1,17 @@
-# Hi, I'm Venkatesh Ramakrishnan 👋
-**Head of Quantitative Finance & Data Science | Cloud Architect | PhD in Bio-Inspired Algorithms**
+# Venkatesh Ramakrishnan, PhD 👋
+**Head of Quantitative Finance & Data Science | Cloud Architect**
 
-> Full-stack engineer with 5+ years shipping AI-integrated products. Currently focused on orchestrating multi-agent AI systems for spreadsheet automation.
+[cite_start]PhD in Bio-Inspired Algorithms with 5+ years of experience shipping AI-integrated products[cite: 3, 25, 27]. [cite_start]I specialize in building agentic AI, automated trading systems, and enterprise-grade cloud architecture[cite: 7, 11, 43].
+
+### 🧬 Expertise
+- [cite_start]**Quantitative Finance:** Algorithmic trading strategies & backtesting (Matsya Capital).
+- [cite_start]**Cloud Architecture:** AWS/GCP/Oracle migrations and serverless design (Frezway/Bisoft)[cite: 11, 14, 43].
+- [cite_start]**Research:** Molecular dynamics simulations in C++ and evolutionary algorithms[cite: 27, 43].
 
 ### 🛠 Tech Stack
-- [cite_start]**Languages:** Python, Rust, Julia, Java, TypeScript, C++ [cite: 28-33, 43]
-- [cite_start]**AI/ML:** PyTorch, TensorFlow, Reinforcement Learning, Evolutionary Algorithms [cite: 16, 27]
-- [cite_start]**Cloud:** AWS, GCP, Oracle Cloud (Certified Architect) [cite: 1, 11, 14]
-- [cite_start]**Frontend/Backend:** React, Node.js, Django, Flutter [cite: 18, 34]
-
-### 🚀 Featured Project: [SheetAI Analyzer](https://github.com/vramonlinebsc/spreadsheet-agent)
-[cite_start]A multi-agent AI tool that connects to Google Sheets to stream real-time insights and dynamic charts.
-
-[Insert a GIF of the Spreadsheet Agent here]
+- [cite_start]**AI/ML:** PyTorch, TensorFlow, Scikit-Learn, Agentic AI[cite: 16, 43].
+- [cite_start]**Engineering:** Python, C++, Rust, Java, Node.js [cite: 28-32, 43].
+- [cite_start]**Infrastructure:** Kubernetes, Docker, VertexAI, AWS Lambda [cite: 16-18, 43].
 
 ---
-📫 **Connect with me:** [venkateshrr.19@gmail.com](mailto:venkateshrr.19@gmail.com)
+[cite_start]📫 **Contact:** venkateshrr.19@gmail.com
